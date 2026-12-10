@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tutorial 001 — Básico | oglEngine</title>
+<meta name="description" content="Baixe o pacote do Tutorial 001 (Básico) da oglEngine: PDF passo a passo e código VBA pronto para importar — janela da engine no UserForm, loop de animação e primeiras primitivas 3D.">
+<link rel="canonical" href="https://oglengine.github.io/oglEngine/t001/">
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+    color: #1e293b;
+    background: #f8fafc;
+    line-height: 1.6;
+  }
+  a { color: #2563eb; }
+  .hero {
+    background: linear-gradient(135deg, #0b1e3a 0%, #123a6d 55%, #1d4e89 100%);
+    color: #f1f5f9;
+    text-align: center;
+    padding: 3.5rem 1.5rem 3rem;
+  }
+  .badge {
+    display: inline-block;
+    font-size: .8rem;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: #93c5fd;
+    border: 1px solid #3b82f6;
+    border-radius: 999px;
+    padding: .3rem .9rem;
+    margin-bottom: 1.2rem;
+  }
+  .hero h1 { font-size: 2.6rem; margin: 0 0 .5rem; }
+  .hero p.lead { font-size: 1.15rem; max-width: 44rem; margin: 0 auto 2rem; color: #dbeafe; }
+  .buttons a {
+    display: inline-block;
+    margin: .35rem;
+    padding: .85rem 1.6rem;
+    border-radius: .5rem;
+    text-decoration: none;
+    font-weight: 600;
+  }
+  .btn-primary { background: #dc2626; color: #fff; }
+  .btn-primary:hover { background: #b91c1c; }
+  .btn-ghost { border: 1px solid #93c5fd; color: #dbeafe; }
+  .btn-ghost:hover { background: rgba(147,197,253,.15); }
+  main { max-width: 60rem; margin: 0 auto; padding: 2.5rem 1.5rem 3rem; }
+  h2 { font-size: 1.6rem; margin: 2.2rem 0 .8rem; color: #0b1e3a; }
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+    gap: 1rem;
+  }
+  .card {
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: .75rem;
+    padding: 1.2rem 1.4rem;
+  }
+  .card strong { display: block; margin-bottom: .3rem; color: #0b1e3a; }
+  ol, ul { padding-left: 1.4rem; }
+  .note {
+    background: #eff6ff;
+    border-left: 4px solid #2563eb;
+    border-radius: .4rem;
+    padding: 1rem 1.3rem;
+    margin: 1.2rem 0;
+  }
+  footer {
+    text-align: center;
+    color: #64748b;
+    font-size: .9rem;
+    padding: 2rem 1.5rem 3rem;
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <span class="badge">Tutorial 001 · oglEngine</span>
+  <h1>Básico</h1>
+  <p class="lead">
+    A porta de entrada da série: a janela da engine dentro de um UserForm do Excel,
+    o loop de animação com temporização e encerramento limpo, e as primeiras
+    primitivas 3D com <code>DrawMesh</code>.
+  </p>
+  <div class="buttons">
+    <a class="btn-primary" href="https://github.com/oglEngine/oglEngine/releases/download/tutorial-001/Tutorial_001_Basico.zip">⬇ Baixar o Tutorial 001 (.zip)</a>
+    <a class="btn-ghost" href="https://github.com/oglEngine/oglEngine/releases/latest">Instalar a oglEngine</a>
+  </div>
+</header>
+
+<main>
+  <h2>Como começar</h2>
+  <ol>
+    <li><strong>Instale a oglEngine</strong> (release <code>v0.1.0</code>) — se o Windows
+      mostrar o aviso do SmartScreen, clique em <em>Mais informações → Executar assim mesmo</em>.</li>
+    <li><strong>Baixe e descompacte este pacote</strong> pelo botão acima.</li>
+    <li><strong>Abra o PDF e siga o LEIA-ME</strong> — a pasta <code>codigo\</code> traz os módulos
+      VBA prontos para importar (<code>.bas</code>, <code>.frm/.frx</code>) para o editor VBA do Excel.</li>
+  </ol>
+
+  <h2>O que vem no pacote</h2>
+  <div class="cards">
+    <div class="card">
+      <strong>📖 Tutorial_Basico.pdf</strong>
+      O passo a passo completo deste tutorial, do zero até a cena animada.
+    </div>
+    <div class="card">
+      <strong>🧩 Pasta codigo\</strong>
+      Código VBA pronto para importar, com o <code>LEIA-ME.txt</code> listando
+      os arquivos e onde salvar o seu <code>.xlsm</code>.
+    </div>
+    <div class="card">
+      <strong>🖥️ Conceitos do episódio</strong>
+      Viewport no UserForm (<code>InitInForm</code>), loop com temporização
+      (Sleep/QPC) e matrizes de transformação.
+    </div>
+  </div>
+
+  <div class="note">
+    <strong>Planilhas bloqueadas pelo Windows?</strong> Arquivos <code>.xlsm</code> baixados da
+    internet podem ter as macros bloqueadas. Antes de abrir: botão direito no arquivo →
+    <strong>Propriedades → marque “Desbloquear” → OK</strong>.
+  </div>
+</main>
+
+<footer>
+  <a href="../">← oglEngine — página inicial</a> ·
+  <a href="https://www.youtube.com/@claudineyribeiro518">Canal no YouTube</a><br>
+  © 2026 Claudiney Ribeiro · oglEngine
+</footer>
+
+</body>
+</html>
