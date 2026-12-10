@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>oglEngine — Gráficos 3D e som dentro do Excel (VBA)</title>
+<meta name="description" content="Engine gráfica e de áudio OpenGL 4.6 em Rust, exposta como componente COM para Excel/VBA, C#, VB.NET, C++ e Rust.">
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+    color: #1e293b;
+    background: #f8fafc;
+    line-height: 1.6;
+  }
+  a { color: #2563eb; }
+  .hero {
+    background: linear-gradient(135deg, #0b1e3a 0%, #123a6d 55%, #1d4e89 100%);
+    color: #f1f5f9;
+    text-align: center;
+    padding: 4.5rem 1.5rem 3.5rem;
+  }
+  .badge {
+    display: inline-block;
+    font-size: .8rem;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: #93c5fd;
+    border: 1px solid #3b82f6;
+    border-radius: 999px;
+    padding: .3rem .9rem;
+    margin-bottom: 1.2rem;
+  }
+  .hero h1 { font-size: 3.2rem; margin: 0 0 .5rem; }
+  .hero p.lead { font-size: 1.25rem; max-width: 44rem; margin: 0 auto 2rem; color: #dbeafe; }
+  .buttons a {
+    display: inline-block;
+    margin: .35rem;
+    padding: .85rem 1.6rem;
+    border-radius: .5rem;
+    text-decoration: none;
+    font-weight: 600;
+  }
+  .btn-primary { background: #dc2626; color: #fff; }
+  .btn-primary:hover { background: #b91c1c; }
+  .btn-ghost { border: 1px solid #93c5fd; color: #dbeafe; }
+  .btn-ghost:hover { background: rgba(147,197,253,.15); }
+  main { max-width: 60rem; margin: 0 auto; padding: 2.5rem 1.5rem 3rem; }
+  h2 { font-size: 1.6rem; margin: 2.2rem 0 .8rem; color: #0b1e3a; }
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+    gap: 1rem;
+  }
+  .card {
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: .75rem;
+    padding: 1.2rem 1.4rem;
+  }
+  .card strong { display: block; margin-bottom: .3rem; color: #0b1e3a; }
+  ol, ul { padding-left: 1.4rem; }
+  .note {
+    background: #eff6ff;
+    border-left: 4px solid #2563eb;
+    border-radius: .4rem;
+    padding: 1rem 1.3rem;
+    margin: 1.2rem 0;
+  }
+  table { border-collapse: collapse; width: 100%; background: #fff; }
+  th, td { border: 1px solid #e2e8f0; padding: .6rem .9rem; text-align: left; }
+  th { background: #f1f5f9; width: 30%; }
+  footer {
+    text-align: center;
+    color: #64748b;
+    font-size: .9rem;
+    padding: 2rem 1.5rem 3rem;
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <span class="badge">OpenGL 4.6 · Rust · COM · VBA</span>
+  <h1>oglEngine</h1>
+  <p class="lead">
+    Gráficos 3D em tempo real e som 2D/3D dentro de UserForms do Office,
+    sem sair do VBA. Todas as chamadas OpenGL rodam dentro do próprio Excel,
+    por meio de um componente COM que você referencia como qualquer outra biblioteca.
+  </p>
+  <div class="buttons">
+    <a class="btn-primary" href="https://github.com/oglEngine/oglEngine/releases/latest">⬇ Baixar o instalador (trial gratuito)</a>
+    <a class="btn-ghost" href="https://github.com/oglEngine/oglEngine/releases">🎓 Tutoriais e downloads</a>
+    <a class="btn-ghost" href="https://www.youtube.com/@claudineyribeiro518">▶ Canal no YouTube</a>
+  </div>
+</header>
+
+<main>
+  <h2>O que ela faz</h2>
+  <div class="cards">
+    <div class="card">
+      <strong>🖥️ OpenGL 4.6 no Excel</strong>
+      Renderização acelerada por GPU em UserForms do Office 64 bits, direto do editor VBA.
+    </div>
+    <div class="card">
+      <strong>🔊 Áudio 2D e 3D</strong>
+      Sons e música com posicionamento espacial, canais em loop e controle de pitch/volume.
+    </div>
+    <div class="card">
+      <strong>🧩 Componente COM</strong>
+      DLL + TLB com IntelliSense no VBA — referencie como qualquer biblioteca e comece a usar.
+    </div>
+    <div class="card">
+      <strong>💻 Várias linguagens</strong>
+      Uso a partir de VBA, C#, VB.NET, C++ e Rust sobre a mesma engine.
+    </div>
+  </div>
+
+  <h2>Como começar</h2>
+  <ol>
+    <li><strong>Instale a engine</strong> — baixe o instalador na página de
+      <a href="https://github.com/oglEngine/oglEngine/releases/latest">Releases</a> e execute.
+      Se o Windows mostrar o aviso do SmartScreen, clique em <em>Mais informações → Executar assim mesmo</em>.</li>
+    <li><strong>Baixe o tutorial do vídeo</strong> — cada vídeo do canal linka o
+      <code>.zip</code> do seu tutorial na página de Releases.</li>
+    <li><strong>Descompacte e siga o LEIA-ME</strong> — dentro do zip estão o HTML/PDF completos,
+      o código VBA pronto para importar e os assets do tutorial.</li>
+  </ol>
+
+  <div class="note">
+    <strong>Planilhas bloqueadas pelo Windows?</strong> Arquivos <code>.xlsm</code> baixados da
+    internet podem ter as macros bloqueadas. Antes de abrir: botão direito no arquivo →
+    <strong>Propriedades → marque “Desbloquear” → OK</strong>.
+  </div>
+
+  <h2>Requisitos</h2>
+  <table>
+    <tr><th>Sistema</th><td>Windows 10 ou 11, 64 bits</td></tr>
+    <tr><th>Office</th><td>Excel (ou outro aplicativo Office) <strong>64 bits</strong> — a versão 32 bits não é suportada</td></tr>
+    <tr><th>GPU</th><td>Placa com suporte a OpenGL 4.6 e driver atualizado</td></tr>
+  </table>
+
+  <h2>Tutoriais</h2>
+  <p>
+    A série de tutoriais acompanha os vídeos do
+    <a href="https://www.youtube.com/@claudineyribeiro518">canal no YouTube</a>:
+    cada episódio distribui um pacote <code>.zip</code> próprio, com o passo a passo
+    em HTML/PDF, o código-fonte VBA e todos os arquivos necessários para rodar o exemplo
+    (texturas, modelos, shaders e sons). O link direto de cada pacote fica na descrição
+    do vídeo correspondente — e todos ficam reunidos na página de
+    <a href="https://github.com/oglEngine/oglEngine/releases">Releases</a>.
+  </p>
+</main>
+
+<footer>
+  © 2026 Claudiney Ribeiro · oglEngine<br>
+  Dúvidas e sugestões: <a href="mailto:cbribeiro1@gmail.com">cbribeiro1@gmail.com</a>
+</footer>
+
+</body>
+</html>
